@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Japan - ZMP Travel Guide</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    function toggleHotels(id){
+      var x=document.getElementById(id);
+      x.style.display = (x.style.display==="block") ? "none":"block";
+    }
+  </script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="top-navbar">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <h1 style="font-family: 'Bebas Neue', sans-serif; font-size: 40px; margin:0; color:#d65106;">
+            ZMP Travel Guide
+          </h1>
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbars-rs-food">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbars-rs-food">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item active"><a class="nav-link" href="countries.html">Countries</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="tips.html">Travel Tips</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Japan Tourist Spots -->
+  <section class="container mt-5">
+    <h2>Japan - Famous Tourist Spots</h2>
+
+    <!-- Mount Fuji -->
+    <div class="card mb-3">
+      <img src="images/mount-fuji.jpg" class="card-img-top" alt="Mount Fuji">
+      <div class="card-body">
+        <h3>Mount Fuji</h3>
+        <p>Japan’s tallest mountain and an iconic symbol, Mount Fuji is popular for hiking and sightseeing.</p>
+        <button class="btn btn-warning" onclick="toggleHotels('fujiHotels')">Nearby Hotels</button>
+        <div id="fujiHotels" style="display:none;">
+          <p>Fuji View Hotel - 2km - ★★★★ - $150/night</p>
+          <p>Kawaguchiko Onsen Inn - 3km - ★★★★ - $120/night</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fushimi Inari Shrine -->
+    <div class="card mb-3">
+      <img src="images/fushimi-inari.jpg" class="card-img-top" alt="Fushimi Inari Shrine">
+      <div class="card-body">
+        <h3>Fushimi Inari Shrine</h3>
+        <p>Located in Kyoto, famous for its thousands of red torii gates leading up the mountain trail.</p>
+        <button class="btn btn-warning" onclick="toggleHotels('inariHotels')">Nearby Hotels</button>
+        <div id="inariHotels" style="display:none;">
+          <p>Kyoto Granbell Hotel - 1km - ★★★★ - $140/night</p>
+          <p>Hotel The Celestine Kyoto - 2km - ★★★★★ - $200/night</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tokyo Skytree -->
+    <div class="card mb-3">
+      <img src="images/tokyo-skytree.jpg" class="card-img-top" alt="Tokyo Skytree">
+      <div class="card-body">
+        <h3>Tokyo Skytree</h3>
+        <p>The tallest tower in Japan with an observation deck offering stunning views of Tokyo.</p>
+        <button class="btn btn-warning" onclick="toggleHotels('skytreeHotels')">Nearby Hotels</button>
+        <div id="skytreeHotels" style="display:none;">
+          <p>ONE@Tokyo - 0.5km - ★★★★ - $130/night</p>
+          <p>Tobu Hotel Levant Tokyo - 1km - ★★★★ - $160/night</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-area bg-f">
+    <div class="container">
+      <p class="company-name">© 2025 ZMP Travel Guide | Rich Zymund Azagra | Web Systems and Technologies IT3G</p>
+    </div>
+  </footer>
+</body>
+</html>

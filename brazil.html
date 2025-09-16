@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Brazil - ZMP Travel Guide</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    function toggleHotels(id){
+      var x=document.getElementById(id);
+      x.style.display = (x.style.display==="block") ? "none":"block";
+    }
+  </script>
+</head>
+<body>
+  <header class="top-navbar">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <h1 style="font-family: 'Bebas Neue', sans-serif; font-size: 40px; margin:0; color:#d65106;">
+            ZMP Travel Guide
+          </h1>
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbars-rs-food">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbars-rs-food">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item active"><a class="nav-link" href="countries.html">Countries</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="tips.html">Travel Tips</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="container mt-5">
+    <h2>Brazil - Famous Tourist Spots</h2>
+
+    <div class="card mb-3">
+      <img src="images/christ-redeemer.jpg" class="card-img-top" alt="Christ the Redeemer">
+      <div class="card-body">
+        <h3>Christ the Redeemer</h3>
+        <p>One of the New Seven Wonders of the World, overlooking Rio de Janeiro from Mount Corcovado.</p>
+        <button class="btn btn-warning" onclick="toggleHotels('redeemerHotels')">Nearby Hotels</button>
+        <div id="redeemerHotels" style="display:none;">
+          <p>Hotel Fasano Rio de Janeiro - 3km - ★★★★★ - $280/night</p>
+          <p>Windsor California Copacabana - 4km - ★★★★ - $180/night</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-3">
+      <img src="images/iguazu-falls.jpg" class="card-img-top" alt="Iguazu Falls">
+      <div class="card-body">
+        <h3>Iguazu Falls</h3>
+        <p>A massive series of waterfalls on the border of Brazil and Argentina, surrounded by lush rainforest.</p>
+        <button class="btn btn-warning" onclick="toggleHotels('iguazuHotels')">Nearby Hotels</button>
+        <div id="iguazuHotels" style="display:none;">
+          <p>Belmond Hotel das Cataratas - 1km - ★★★★★ - $300/night</p>
+          <p>Sanma Hotel - 2km - ★★★★ - $170/night</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-3">
+      <img src="images/amazon-rainforest.jpg" class="card-img-top" alt="Amazon Rainforest">
+      <div class="card-body">
+        <h3>Amazon Rainforest</h3>
+        <p>The largest rainforest in the world, home to incredible biodiversity and adventure tours.</p>
+        <button class="btn btn-warning" onclick="toggleHotels('amazonHotels')">Nearby Hotels</button>
+        <div id="amazonHotels" style="display:none;">
+          <p>Amazon Ecopark Jungle Lodge - 5km - ★★★★ - $160/night</p>
+          <p>Juma Amazon Lodge - 7km - ★★★★ - $140/night</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-area bg-f">
+    <div class="container">
+      <p class="company-name">© 2025 ZMP Travel Guide | Rich Zymund Azagra | Web Systems and Technologies IT3G</p>
+    </div>
+  </footer>
+</body>
+</html>

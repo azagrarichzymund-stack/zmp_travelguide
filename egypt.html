@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Egypt - ZMP Travel Guide</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    function toggleHotels(id){
+      var x=document.getElementById(id);
+      x.style.display = (x.style.display==="block") ? "none":"block";
+    }
+  </script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="top-navbar">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <h1 style="font-family: 'Bebas Neue', sans-serif; font-size: 40px; margin:0; color:#d65106;">
+            ZMP Travel Guide
+          </h1>
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbars-rs-food">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbars-rs-food">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item active"><a class="nav-link" href="countries.html">Countries</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="tips.html">Travel Tips</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="container mt-5">
+    <h2>Egypt - Famous Tourist Spots</h2>
+
+
+    <div class="card mb-3">
+      <img src="images/pyramids-giza.jpg" class="card-img-top" alt="Pyramids of Giza">
+      <div class="card-body">
+        <h3>Pyramids of Giza</h3>
+        <p>The last of the ancient Seven Wonders of the World, located near Cairo.</p>
+        <button class="btn btn-warning" onclick="toggleHotels('gizaHotels')">Nearby Hotels</button>
+        <div id="gizaHotels" style="display:none;">
+          <p>Marriott Mena House - 0.8km - ★★★★★ - $250/night</p>
+          <p>Pyramids Valley Boutique Hotel - 1km - ★★★★ - $120/night</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-3">
+      <img src="images/sphinx.jpg" class="card-img-top" alt="Great Sphinx of Giza">
+      <div class="card-body">
+        <h3>Great Sphinx of Giza</h3>
+        <p>A colossal limestone statue with the body of a lion and the head of a pharaoh.</p>
+        <button class="btn btn-warning" onclick="toggleHotels('sphinxHotels')">Nearby Hotels</button>
+        <div id="sphinxHotels" style="display:none;">
+          <p>Best View Pyramids Hotel - 0.5km - ★★★ - $90/night</p>
+          <p>Pyramids Guest House - 1.2km - ★★★★ - $110/night</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-3">
+      <img src="images/abu-simbel.jpg" class="card-img-top" alt="Abu Simbel Temples">
+      <div class="card-body">
+        <h3>Abu Simbel Temples</h3>
+        <p>Two massive rock temples built by Pharaoh Ramses II in southern Egypt.</p>
+        <button class="btn btn-warning" onclick="toggleHotels('abuHotels')">Nearby Hotels</button>
+        <div id="abuHotels" style="display:none;">
+          <p>Seti Abu Simbel Lake Resort - 2km - ★★★★ - $160/night</p>
+          <p>Eskaleh Nubian Ecolodge - 3km - ★★★★ - $140/night</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-area bg-f">
+    <div class="container">
+      <p class="company-name">© 2025 ZMP Travel Guide | Rich Zymund Azagra | Web Systems and Technologies IT3G</p>
+    </div>
+  </footer>
+</body>
+</html>
